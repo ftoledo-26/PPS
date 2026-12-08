@@ -1,0 +1,3 @@
+# unittest viene incluido en Python; no necesita instalación.
+# Opcional: pytest también ejecuta las pruebas de unittest.
+pytest>=7.0
